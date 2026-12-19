@@ -15,13 +15,13 @@ End-to-end SQL analysis of the public Brazilian e-commerce dataset by Olist: dat
 
 ### Charts
 
-![Monthly revenue](charts/01_monthly_revenue.png)
+![Monthly revenue](01_monthly_revenue.png)
 
-![Late deliveries by month](charts/02_late_delivery_pct.png)
+![Late deliveries by month](02_late_delivery_pct.png)
 
 | Review score: late vs on-time | Customer retention |
 |---|---|
-| ![Review score](charts/03_review_score.png) | ![Retention](charts/04_retention.png) |
+| ![Review score](03_review_score.png) | ![Retention](04_retention.png) |
 
 **Recommendations:** (a) prepare logistics capacity before demand peaks, (b) track the late-delivery rate as a main KPI, (c) investigate retention actions for first-time buyers, since growth currently depends on new customers.
 
@@ -49,7 +49,7 @@ End-to-end SQL analysis of the public Brazilian e-commerce dataset by Olist: dat
 load_data.py                  # loads the 9 CSV files into SQLite
 olist_analysis.sql            # all queries: data quality, trend, delivery, reviews, retention
 make_charts.py                # builds the 4 charts from the database
-charts/                       # chart images used in this README
+01_...04_*.png                # chart images used in this README
 ```
 
 ## How to reproduce
